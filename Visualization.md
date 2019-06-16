@@ -16,7 +16,7 @@ createVisual(visualType: string, layout?: models.IVisualLayout): Promise<models.
 ```
 The returned value contains an object that represents the newly created visual. 
 Extract this object from the response and use visual data binding and properties APIs to edit the visual according to your needs.
-Learn more about [visual data binding]() and [visual properties]() APIs
+Learn more about [visual data binding](/Data-binding) and [visual properties]() APIs
 ```javascript
 interface IVisualResponse {
   visual: IVisual;
