@@ -1,6 +1,6 @@
 
 # Visual creation APIs
-With visual creation API you can add, remove and change visuals.
+With visualization API you can add, remove and change visuals.
 ## Create Visual
 Adds a new visual to a report page with a default or custom layout. 
 #### API
