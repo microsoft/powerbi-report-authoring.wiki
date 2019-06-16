@@ -93,7 +93,7 @@ The installed visuals are native visuals , and custom visuals that were installe
 If no such mapping exists between the visual types, `changeType` will fail.
  Learn more about visual data binding [here](https://github.com/microsoft/powerbi-report-authoring/wiki/Data-binding)
 
-#### Available native visuals
+## Available native visuals
 * actionButton
 * animatedNumber
 * areaChart
