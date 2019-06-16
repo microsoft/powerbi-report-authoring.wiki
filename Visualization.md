@@ -92,3 +92,61 @@ The installed visuals are native visuals , and custom visuals that were installe
 * Different visual types has different data binding rules, so if any data fields were applied to a visual and `changeType` is being used, then the data fields might be mapped to a different dataRole, if such a mapping is defined on the visual type metadata.
 If no such mapping exists between the visual types, `changeType` will fail.
  Learn more about visual data binding [here](https://github.com/microsoft/powerbi-report-authoring/wiki/Data-binding)
+
+#### Available native visuals
+* actionButton
+* animatedNumber
+* areaChart
+* barChart
+* basicShape
+* card
+* multiRowCard
+* clusteredBarChart
+* clusteredColumnChart
+* columnChart
+* comboChart
+* dataDotChart
+* dataDotClusteredColumnComboChart
+* dataDotStackedColumnComboChart
+* donutChart
+* funnel
+* gauge
+* hundredPercentStackedBarChart
+* hundredPercentStackedColumnChart
+* image
+* lineChart
+
+* lineStackedColumnComboChart
+* lineClusteredColumnComboChart
+* map
+* filledMap
+* ribbonChart
+* shapeMap
+* treemap
+* sunburst
+* pieChart
+* realTimeLineChart
+* scatterChart
+* stackedAreaChart
+* table
+* matrix
+* tableEx
+* pivotTable
+* accessibleTable
+* slicer
+* filterSlicer
+* textbox
+* waterfallChart
+* cheerMeter
+* consoleWriter
+* helloIVisual
+* scriptVisual
+* pythonVisual
+* kpi
+* keyDriversVisual
+* distributionFactorsVisual
+* bingSocialTweets
+* bingSocialNews
+* heatMap
+* dataViewer
+* debugVisual
