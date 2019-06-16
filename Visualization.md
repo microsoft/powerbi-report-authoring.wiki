@@ -1,0 +1,95 @@
+
+# Visual creation APIs
+With visual creation API you can add, remove and change visuals.
+## Create Visual
+Adds a new visual to a report page with a default or custom layout. 
+#### API
+```javascript
+/**
+* Creates an empty visual of a specific type.
+* IMPORTANT: Visuals which are not installed in visualization pane cannot be added.
+* This is true for custom visuals that are not installed and native visuals that were uninstalled.
+* @param visualType - The type of the visual to create.
+* @param layout – Optional. The layout which will be applied to the new visual. Default: a best effort to put a new visual in an empty space on the canvas.
+* @returns {visual}
+*/
+createVisual(visualType: string, layout?: models.IVisualLayout): Promise<models.ICreateVisualResponse>
+```
+The returned value contains an object that represents the newly created visual. 
+Extract this object from the response and use visual data binding and properties APIs to edit the visual according to your needs.
+Learn more about [visual data binding]() and [visual properties]() APIs
+```javascript
+interface IVisualResponse {
+  visual: IVisual;
+}
+
+interface ICreateVisualResponse extends IVisualResponse {}
+```
+#### Code samples 
+Create a new area chart visual on the report page, using a custom layout:
+```javascript
+const customLayout: pbi.models.IVisualLayout{
+	width: 1600,
+	height: 1200
+},
+page.createVisual('areaChart', customLayout)
+  .then(createVisualResponse => {
+	  ....
+});
+```
+Learn how to create custom layouts [here]([https://github.com/microsoft/PowerBI-JavaScript/wiki/Custom-Layout](https://github.com/microsoft/PowerBI-JavaScript/wiki/Custom-Layout))
+
+Create a new area chart visual on the report page, using default layout:
+```javascript
+page.createVisual('areaChart')
+  .then(createVisualResponse => {
+	  ....
+});
+```
+## Change Visual Type
+Change an existing visual type.
+#### API
+```javascript
+/**
+* Changes the visual type of an existing visual.
+* @param visualType – a new visual type.
+*/
+changeType(visualType: string): Promise<void>
+```
+#### Code sample
+```javascript
+visual.changeType('pieChart')
+  .catch(errors => {
+    // Handle error
+  });
+```
+## Remove Visual
+Remove a visual from a report page.
+#### API
+```javascript
+/**
+* Deletes a visual by a visual name.
+* @param visualName – The name of the visual to delete.
+*/
+deleteVisual(visualName: string): Promise<void> 
+```
+#### Code sample
+```javascript
+page.deleteVisual('')
+  .catch(errors => {
+    // Handle error
+  });
+```
+
+#### Limitations
+* Visual creation APIs are available only after the report was rendered. 
+Listen on report `rendered` event and trigger visual authoring APIs only after it was fired.
+Learn more about event handling [here]([https://github.com/microsoft/PowerBI-JavaScript/wiki/Handling-Events](https://github.com/microsoft/PowerBI-JavaScript/wiki/Handling-Events))
+
+* Only visuals which are installed in visualization pane can be added to the report.
+The installed visuals are native visuals , and custom visuals that were installed from the marketplace or imported from a file. 
+`createVisual` or `changeType` will fail if the target visual type is not installed.
+
+* Different visual types has different data binding rules, so if any data fields were applied to a visual and `changeType` is being used, then the data fields might be mapped to a different dataRole, if such a mapping is defined on the visual type metadata.
+If no such mapping exists between the visual types, `changeType` will fail.
+ Learn more about visual data binding [here]()
