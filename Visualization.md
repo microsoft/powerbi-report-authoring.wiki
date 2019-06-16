@@ -5,7 +5,7 @@ Adds a new visual to a report page with a default or custom layout.
 #### API
 ```javascript
 /**
-* Creates an empty visual of a specific type.
+* Creates an empty visual of a specific type. You can find a list of native visual types [here](https://github.com/microsoft/powerbi-report-authoring/wiki/Visualization#available-native-visuals)
 * IMPORTANT: Visuals which are not installed in visualization pane cannot be added.
 * This is true for custom visuals that are not installed and native visuals that were uninstalled.
 * @param visualType - The type of the visual to create.
@@ -46,7 +46,7 @@ page.createVisual('areaChart')
 });
 ```
 ## Change Visual Type
-Change an existing visual type.
+Change an existing visual type. You can find a list of native visual types [here](https://github.com/microsoft/powerbi-report-authoring/wiki/Visualization#available-native-visuals)
 #### API
 ```javascript
 /**
