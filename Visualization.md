@@ -31,6 +31,7 @@ const customLayout: pbi.models.IVisualLayout {
 	width: 1600,
 	height: 1200
 }
+
 page.createVisual('areaChart', customLayout)
   .then(createVisualResponse => {
 	  ....
