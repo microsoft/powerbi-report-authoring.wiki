@@ -16,7 +16,7 @@ createVisual(visualType: string, layout?: models.IVisualLayout): Promise<models.
 ```
 The returned value contains an object that represents the newly created visual. 
 Extract this object from the response and use visual data binding and properties APIs to edit the visual according to your needs.
-Learn more about [visual data binding](/Data-binding) and [visual properties]() APIs
+Learn more about [visual data binding](https://github.com/microsoft/powerbi-report-authoring/wiki/Data-binding) and [visual properties](https://github.com/microsoft/powerbi-report-authoring/wiki/Properties) APIs
 ```javascript
 interface IVisualResponse {
   visual: IVisual;
@@ -91,4 +91,4 @@ The installed visuals are native visuals , and custom visuals that were installe
 
 * Different visual types has different data binding rules, so if any data fields were applied to a visual and `changeType` is being used, then the data fields might be mapped to a different dataRole, if such a mapping is defined on the visual type metadata.
 If no such mapping exists between the visual types, `changeType` will fail.
- Learn more about visual data binding [here]()
+ Learn more about visual data binding [here](https://github.com/microsoft/powerbi-report-authoring/wiki/Data-binding)
