@@ -39,8 +39,8 @@ Defines the type of theme color property.
 id: the id of the theme color
 shade: defines the percent of the color shade (values between -1 to 1)
 
-For example:
-[[images/themeColorId.PNG]]
+For example:  
+[[images/themeColorId.PNG]]  
 
 to define Theme color 5, 20% lighter, as you can see in the picture above, the object should be defined as following:
 ```javascript
