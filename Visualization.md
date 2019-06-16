@@ -27,16 +27,16 @@ interface ICreateVisualResponse extends IVisualResponse {}
 #### Code samples 
 Create a new area chart visual on the report page, using a custom layout:
 ```javascript
-const customLayout: pbi.models.IVisualLayout{
+const customLayout: pbi.models.IVisualLayout {
 	width: 1600,
 	height: 1200
-},
+}
 page.createVisual('areaChart', customLayout)
   .then(createVisualResponse => {
 	  ....
 });
 ```
-Learn how to create custom layouts [here]([https://github.com/microsoft/PowerBI-JavaScript/wiki/Custom-Layout](https://github.com/microsoft/PowerBI-JavaScript/wiki/Custom-Layout))
+Learn how to create custom layouts [here](https://github.com/microsoft/PowerBI-JavaScript/wiki/Custom-Layout)
 
 Create a new area chart visual on the report page, using default layout:
 ```javascript
@@ -74,7 +74,7 @@ deleteVisual(visualName: string): Promise<void>
 ```
 #### Code sample
 ```javascript
-page.deleteVisual('')
+page.deleteVisual('visualName')
   .catch(errors => {
     // Handle error
   });
@@ -83,7 +83,7 @@ page.deleteVisual('')
 #### Limitations
 * Visual creation APIs are available only after the report was rendered. 
 Listen on report `rendered` event and trigger visual authoring APIs only after it was fired.
-Learn more about event handling [here]([https://github.com/microsoft/PowerBI-JavaScript/wiki/Handling-Events](https://github.com/microsoft/PowerBI-JavaScript/wiki/Handling-Events))
+Learn more about event handling [here](https://github.com/microsoft/PowerBI-JavaScript/wiki/Handling-Events)
 
 * Only visuals which are installed in visualization pane can be added to the report.
 The installed visuals are native visuals , and custom visuals that were installed from the marketplace or imported from a file. 
