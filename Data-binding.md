@@ -102,14 +102,14 @@ ITarget = (IColumnTarget | IHierarchyLevelTarget | IMeasureTarget | INotSupporte
 ```
 #####  Sample of data fields
 ```javascript
-const column = pbi.models.IColumnTarget = {
+const column: pbi.models.IColumnTarget = {
   $schema: "http://powerbi.com/product/schema#column",
   table: "Store",
   column: "Name"
 };
 ```
 ```javascript
-const columnAggregation = pbi.models.IColumnAggrTarget= {
+const columnAggregation: pbi.models.IColumnAggrTarget= {
   $schema: "http://powerbi.com/product/schema#columnAggr",
   table: "Store",
   column: "Name",
@@ -117,14 +117,14 @@ const columnAggregation = pbi.models.IColumnAggrTarget= {
 };
 ```
 ```javascript
-const measure = pbi.models.IMeasureTarget = {
+const measure: pbi.models.IMeasureTarget = {
   $schema: "http://powerbi.com/product/schema#measure",
   table: "Store",
   measure: "SalesAmount"
 };
 ```
 ```javascript
-const hierarchyLevel = pbi.models.IHierarchyLevelTarget= {
+const hierarchyLevel: pbi.models.IHierarchyLevelTarget= {
   $schema: "http://powerbi.com/product/schema#hierarchyLevel",
   table: "Sales",
   hierarchy: "OrderDate",
@@ -132,7 +132,7 @@ const hierarchyLevel = pbi.models.IHierarchyLevelTarget= {
 };
 ```
 ```javascript
-const hierarchyLevelAggr = pbi.models.IFilterColumnAggrTarget= {
+const hierarchyLevelAggr: pbi.models.IFilterColumnAggrTarget= {
   $schema: "http://powerbi.com/product/schema#hierarchyLevelAggr",
   table: "Sales",
   hierarchy: "OrderDate",
