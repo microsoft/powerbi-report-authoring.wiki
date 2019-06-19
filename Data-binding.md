@@ -140,6 +140,7 @@ const hierarchyLevelAggr: pbi.models.IFilterColumnAggrTarget= {
   aggregationFunction: "Count"
 };
 ```
+> Note: To apply Date table data fields, use `IColumn` structure. Learn more about Date tables [here](https://docs.microsoft.com/en-us/power-bi/desktop-date-tables).
 ### Get data fields
 Gets all of the data fields that are currently applied on a dataRole.
 #### API
