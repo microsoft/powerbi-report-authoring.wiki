@@ -1,4 +1,4 @@
-s# Visual Properties
+# Visual Properties
 
 ## Definitions
 
@@ -42,7 +42,7 @@ shade: defines the percent of the color shade (values between -1 to 1)
 For example:  
 [[images/themeColorId.PNG]]  
 
-to define Theme color 5, 20% lighter, as you can see in the picture above, the object should be defined as following:
+to define Theme color 5, 20% lighter, as you can see in the picture above, the object should be defined as follows:
 ```javascript
 let themeColorProperty: IThemeColorProperty = {
   id: 5;
@@ -81,7 +81,7 @@ const defaultValue = {
 ```
 
 ## API
-(See section below on <a href="#availableProperties">Available Properties</a> for the currently supported properties)
+(See the section below on <a href="#availableProperties">Available Properties</a> for the currently supported properties)
 
 ### Retrieving a property:
 ```javascript
@@ -147,7 +147,7 @@ report.getPages()
   });
 ```
 ## <a name="availableProperties">Available Properties</a>
-> Note: the table below refers to native visuals only, please see the section below regarding custom visuals.
+> Note: the table below refers to native visuals only. Please see the section below regarding custom visuals.
 
 | Object name  | Property name   | Types                          |
 |--------------|-----------------|--------------------------------|
@@ -194,7 +194,7 @@ report.getPages()
 |              | visible         | Boolean                        |
 
 ### Custom visuals properties
-Custom visuals defines their own properties, therefore, to find the objectName and propertyName, one should check the custom visual source code.
+Custom visuals defines their own properties, therefore, to find the objectName and propertyName, you should check the custom visual source code.
 Custom visuals code is open source, their repository can be find on github.
 
 For example: looking at the custom visual **"Mekko Chart"**,
