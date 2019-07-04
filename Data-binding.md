@@ -1,5 +1,5 @@
 # Visual data binding
-With visual data binding API you can control the data that is being displayed in a report visual.
+With the visual data binding API you can control the data that's displayed in a report visual.
 ## Get capabilities
 Retrieves the visual's metadata.
 ### Report Level
@@ -66,7 +66,7 @@ interface IVisualDataRole {
 Retrieving visual metadata is available for Native visuals or Custom visuals that are installed on the report.
 
 ## Add data field
-Bind a data field to one of the visual's dataRoles.
+Binds a data field to one of the visual's dataRoles.
 ### API
 ```javascript
 /**
