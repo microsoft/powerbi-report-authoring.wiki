@@ -47,7 +47,7 @@ page.createVisual('areaChart')
 });
 ```
 ## Change Visual Type
-Change an existing visual type. You can find a list of native visual types [here](https://github.com/microsoft/powerbi-report-authoring/wiki/Visualization#available-native-visuals)
+Changes an existing visual type. You can find a list of native visual types [here](https://github.com/microsoft/powerbi-report-authoring/wiki/Visualization#available-native-visuals)
 #### API
 ```javascript
 /**
@@ -64,7 +64,7 @@ visual.changeType('pieChart')
   });
 ```
 ## Remove Visual
-Remove a visual from a report page.
+Removes a visual from a report page.
 #### API
 ```javascript
 /**
@@ -90,7 +90,7 @@ Learn more about event handling [here](https://github.com/microsoft/PowerBI-Java
 The installed visuals are native visuals , and custom visuals that were installed from the marketplace or imported from a file. 
 `createVisual` or `changeType` will fail if the target visual type is not installed.
 
-* Different visual types has different data binding rules, so if any data fields were applied to a visual and `changeType` is being used, then the data fields might be mapped to a different dataRole, if such a mapping is defined on the visual type metadata.
+* Different visual types have different data binding rules, so if any data fields were applied to a visual and `changeType` is being used, then the data fields might be mapped to a different dataRole, if such a mapping is defined on the visual type metadata.
 If no such mapping exists between the visual types, `changeType` will fail.
  Learn more about visual data binding [here](https://github.com/microsoft/powerbi-report-authoring/wiki/Data-binding)
 
