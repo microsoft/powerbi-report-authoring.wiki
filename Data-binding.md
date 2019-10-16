@@ -180,3 +180,14 @@ visual.removeDataField('Category', 2)
 ```
 `getDataFields` can be used to retrieve the index of the data field. 
 The index of the target in `getDataFields` result array is the same as the index for removal.
+
+## Aggregation Function
+Possible values of aggregationFunction are:
+Avg
+Count
+Min
+Max
+CountNonNull
+Median
+StandardDeviation
+Variance
