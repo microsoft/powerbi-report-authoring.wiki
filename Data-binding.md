@@ -183,6 +183,7 @@ The index of the target in `getDataFields` result array is the same as the index
 
 ## Aggregation Function
 Possible values of aggregationFunction are:
+* DoNotSummarize
 * Avg
 * Count
 * Min
