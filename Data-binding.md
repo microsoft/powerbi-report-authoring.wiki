@@ -91,7 +91,7 @@ visual.addDataField('Category', dataField).
   });
 ```
 #### Constructing data fields:
-ITarget interfaces describes a data field.  Visual's API supports the following data fields types: 
+ITarget interfaces describe a data field. Visual's API supports the following data field types: 
 * column
 * column aggregation
 * measure
@@ -113,9 +113,10 @@ const columnAggregation: pbi.models.IColumnAggrTarget= {
   $schema: "http://powerbi.com/product/schema#columnAggr",
   table: "Store",
   column: "Name",
-  aggregationFunction: "Count"
+  aggregationFunction: "Count" // Optional, if not supplied default is used.
 };
 ```
+> Note: If no `aggregationFunction` is supplied, the default one is applied based on the visual.
 ```javascript
 const measure: pbi.models.IMeasureTarget = {
   $schema: "http://powerbi.com/product/schema#measure",
@@ -182,7 +183,7 @@ visual.removeDataField('Category', 2)
 The index of the target in `getDataFields` result array is the same as the index for removal.
 
 ## Aggregation Function
-Possible values of aggregationFunction are:
+For column aggregation and hierarchy level aggregation data fields, it is possible to determine the aggregation function. Possible values of aggregation functions are: 
 * DoNotSummarize
 * Avg
 * Count
