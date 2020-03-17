@@ -26,7 +26,7 @@ interface IVisualResponse {
 interface ICreateVisualResponse extends IVisualResponse {}
 ```
 #### Code samples 
-Create a new area chart visual on the report page, using a custom layout:
+Create a new area chart visual on the report page, using a custom layout without focusing on it:
 ```javascript
 const customLayout: pbi.models.IVisualLayout {
 	width: 1600,
