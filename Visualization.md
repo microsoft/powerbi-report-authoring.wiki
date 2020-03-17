@@ -33,7 +33,7 @@ const customLayout: pbi.models.IVisualLayout {
 	height: 1200
 }
 
-page.createVisual('areaChart', customLayout, false)
+page.createVisual('areaChart', customLayout, false /* autoFocus */)
   .then(createVisualResponse => {
 	  ....
 });
