@@ -10,9 +10,10 @@ Adds a new visual to a report page with a default or custom layout.
 * This is true for custom visuals that are not installed and native visuals that were uninstalled.
 * @param visualType - The type of the visual to create.
 * @param layout – Optional. The layout which will be applied to the new visual. Default: a best effort to put a new visual in an empty space on the canvas.
+* @param autoFocus – Optional. Focus on the new visual after creation.
 * @returns {visual}
 */
-createVisual(visualType: string, layout?: models.IVisualLayout): Promise<models.ICreateVisualResponse>
+createVisual(visualType: string, layout?: models.IVisualLayout, autoFocus?: boolean): Promise<models.ICreateVisualResponse>
 ```
 The returned value contains an object that represents the newly created visual. 
 Extract this object from the response and use visual data binding and properties APIs to edit the visual according to your needs.
@@ -32,7 +33,7 @@ const customLayout: pbi.models.IVisualLayout {
 	height: 1200
 }
 
-page.createVisual('areaChart', customLayout)
+page.createVisual('areaChart', customLayout, false)
   .then(createVisualResponse => {
 	  ....
 });
