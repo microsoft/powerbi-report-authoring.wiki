@@ -10,6 +10,8 @@ Data binding:
 * [Add data field](https://github.com/microsoft/powerbi-report-authoring/wiki/Data-binding#add-data-field)
 * [Get data fields](https://github.com/microsoft/powerbi-report-authoring/wiki/Data-binding#get-data-fields)
 * [Remove data fields](https://github.com/microsoft/powerbi-report-authoring/wiki/Data-binding#remove-data-fields)
+* [Get data field display name](https://github.com/microsoft/powerbi-report-authoring/wiki/Data-binding#get-data-field-display-name)
+* [Set data field display name](https://github.com/microsoft/powerbi-report-authoring/wiki/Data-binding#set-data-field-display-name)
 
 Properties:
 * [Get property value](https://github.com/microsoft/powerbi-report-authoring/wiki/Properties#retrieving-a-property)
