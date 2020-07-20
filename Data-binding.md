@@ -73,8 +73,9 @@ Binds a data field to one of the visual's dataRoles.
 * Adds a field to a data role.
 * @param dataRole - the name of the target data role.
 * @param dataField - the field to add to the data role. The field can be a column, column with aggregation, measure, hierarchy, or hierarchy with aggregation.
+* @param index - Optional. The index at which data field should be added. Default: the field is added last.
 */
-addDataField(dataRole: string, dataField: models.IBaseTarget): Promise<models.IError>
+addDataField(dataRole: string, dataField: models.IBaseTarget, index?: number): Promise<models.IError>
 ```
 Please note that dataRole parameter is the dataRole `name` property. Get Capabiliteis API can be used to retreive the available dataRoles and names.
 ### Sample
@@ -179,8 +180,52 @@ visual.removeDataField('Category', 2)
     // Handle error
 });
 ```
+
+### Get data field display name
+Gets the display name of one of a dataRole's data fields by index.
+#### API
+```javascript
+/**
+* Gets the display name of a data role field.
+*
+* @param dataRole - the name of the target data role.
+* @param index - the data field index.
+*/
+getDataFieldDisplayName(dataRole: string, index: number): Promise<string>;
+```
+#### Sample
+```javascript
+visual.getDataFieldDisplayName('Category', 1)
+	.then(dataFieldDisplayName => {
+     ...
+});
+```
+
+### Set data field display name
+Sets a new display name to one of the dataRole's data fields by index.
+#### API
+```javascript
+/**
+* Sets the display name of a data role field.
+*
+* @param dataRole - the name of the target data role.
+* @param index - the index at which data field should be renamed.
+* @param newDisplayName - the new display name for the data role field.
+*/
+setDataFieldDisplayName(dataRole: string, index: number, newDisplayName: string): Promise<IError>;
+```
+#### Sample
+```javascript
+visual.setDataFieldDisplayName('Category', 1, 'New Display Name')
+  .catch(errors => {
+    // Handle error
+});
+```
+
+## Retrieve data field index
 `getDataFields` can be used to retrieve the index of the data field. 
 The index of the target in `getDataFields` result array is the same as the index for removal.
+
 
 ## Aggregation Function
 For column aggregation and hierarchy level aggregation data fields, it is possible to determine the aggregation function. Possible values of aggregation functions are: 
